@@ -3,7 +3,7 @@ A django monolith example project for Amdaris Training monolith to microservices
 
 ## Stack
 
-- Python 3.12
+- Python 3.13.2
 - Django
 - Django Rest Framework
 - PostgresSQL
