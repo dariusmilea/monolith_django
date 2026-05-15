@@ -30,6 +30,10 @@ New requirements
 12. Add pagination
 13. Add global exception handling
 14. Replace magic strings with constants
-15. Use mypy
-16. Set DEBUG value based on ENVIRONMENT env value
-17. Set CORS
+15. Set DEBUG value based on ENVIRONMENT env value
+16. Set CORS
+17. A user cannot delete / update a pet which they do not own
+18. A pet should by unique by name, user and type
+19. A pet can be set private / public by the owner (default is private)
+20. A user can only see public pets
+21. Add the possiblity to filter for pets search by name, type or owner (email)
